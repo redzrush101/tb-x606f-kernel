@@ -51,13 +51,13 @@ ifneq ($(KERNELRELEASE),)
         export CFG_FM_CHIP := $(CONFIG_MTK_FM_CHIP)
         subdir-ccflags-y += -D MTK_WCN_REMOVE_KERNEL_MODULE
         subdir-ccflags-y += -D MTK_WCN_BUILT_IN_DRIVER
-        obj-y += ../../../../vendor/mediatek/kernel_modules/connectivity/common/
-        obj-y += ../../../../vendor/mediatek/kernel_modules/connectivity/wlan/adaptor/
-        obj-y += ../../../../vendor/mediatek/kernel_modules/connectivity/wlan/core/gen4m/
-        obj-y += ../../../../vendor/mediatek/kernel_modules/connectivity/bt/mt66xx/legacy/
-        obj-y += ../../../../vendor/mediatek/kernel_modules/connectivity/gps/
-        obj-y += ../../../../vendor/mediatek/kernel_modules/connectivity/fmradio/
-        obj-y += ../../../../vendor/mediatek/kernel_modules/met_drv/4.14/
+        obj-y += common/
+        obj-y += wlan/adaptor/
+        obj-y += wlan/core/gen4m/
+        obj-y += bt/mt66xx/legacy/
+        obj-y += gps/
+        obj-y += fmradio/
+        obj-y += ../met_drv/4.14/
     endif
 
 # Otherwise we were called directly from the command line;
